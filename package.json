@@ -1,0 +1,36 @@
+{
+  "name": "joplin-plugin-taros-tarot",
+  "version": "1.0.0",
+  "description": "Insert deterministic daily tarot draws, three-card spreads, and 78-card Rider-Waite-Smith meanings offline in Joplin notes.",
+  "homepage": "https://tarostarot.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TaroSchenker/joplin-plugin-taros-tarot.git"
+  },
+  "keywords": [
+    "joplin-plugin",
+    "tarot",
+    "journaling",
+    "daily-note",
+    "markdown"
+  ],
+  "author": "Taro's Tarot <contact@tarostarot.com>",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "files": [
+    "publish/",
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dist": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/plugin.test.ts"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  }
+}
